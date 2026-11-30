@@ -34,3 +34,14 @@ npm run dev
 ```
 
 This will run a dev server with auto reloading and an instant preview.
+
+## Google Analytics
+
+Set `VITE_GA_MEASUREMENT_ID` in the Cloudflare Pages production build environment
+to the GA4 web stream's `G-…` measurement ID. The tag runs on TechFren's public
+domains after a visitor chooses **Allow analytics**. With the variable unset,
+the site does not load the Google tag or show the analytics prompt.
+
+In the web stream, enable Enhanced Measurement for page views and turn on
+**Page changes based on browser history events**. After deploying, opt in, open
+a second page using a site link, and check that both page views arrive in GA4.

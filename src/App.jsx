@@ -7,11 +7,13 @@ import Projects from "./pages/Projects.jsx";
 import MediaKit from "./pages/MediaKit.jsx";
 import Newsletter from "./pages/Newsletter.jsx";
 import PreloadResources from "./components/PreloadResources.jsx";
+import GoogleAnalytics from "./components/GoogleAnalytics.jsx";
 
 function App() {
   return (
     <HelmetProvider>
       <PreloadResources />
+      <GoogleAnalytics />
       <Router>
         <Routes>
           <Route exact path="/" element={<Index />} />
