@@ -7,6 +7,62 @@
     "live": "https://gmclip.com"
   },
   {
+    "name": "MacOSVimium",
+    "description": "Vim keybindings for the whole Mac. Press ⌘⇧Space and every button, link, tab, menu item and text field in the front window gets a two-letter label; type it and it clicks. Reads the macOS accessibility tree instead of the screen, with a scroll mode, an element inspector and support for Electron apps. Native Swift, no network, MIT.",
+    "image": "/project-thumbs/macosvimium.jpg",
+    "github": "https://github.com/aj47/MacOSVimium",
+    "live": "https://github.com/aj47/MacOSVimium"
+  },
+  {
+    "name": "Storyviz",
+    "description": "Write a story or script and watch each paragraph become an animated 3D scene as you type. The model streams scenes as small JSON lines that three.js renders on arrival, a coach checks the draft against writing guides and fact-checks it with web search, and the timeline exports the scenes to MP4 in the browser. Built for the Cerebras x Kimi K3.1 Pro hackathon.",
+    "image": "/project-thumbs/storyviz.jpg",
+    "github": "https://github.com/aj47/storyviz",
+    "live": "https://github.com/aj47/storyviz"
+  },
+  {
+    "name": "Retention Loop",
+    "description": "An AI director for YouTube creators. Gemini watches your published videos beside their real audience-retention curves, learns what your viewers respond to, then proposes a payoff-first script and a playable recut of your own footage, rendering the cut, watching it and fixing it in a loop. Built at the Gemini SF hackathon with Next.js and FFmpeg.",
+    "image": "https://opengraph.githubassets.com/1/aj47/retention-loop",
+    "github": "https://github.com/aj47/retention-loop",
+    "live": "https://github.com/aj47/retention-loop"
+  },
+  {
+    "name": "Team Memory MCP",
+    "description": "A shared-memory MCP server ready for enterprise teams. People sign in through WorkOS AuthKit with their company SSO instead of pasting API keys, every note is walled off by organization, and anyone removed from the org loses access on their agent's next call. Runs on Cloudflare Workers with D1.",
+    "image": "https://opengraph.githubassets.com/1/aj47/team-memory-mcp",
+    "github": "https://github.com/aj47/team-memory-mcp",
+    "live": "https://team-memory-mcp.techfren.workers.dev/demo"
+  },
+  {
+    "name": "bb voice",
+    "description": "Hands-free voice for the bb agentic IDE on Android. Talk to a thread's agent and hear its replies with the screen off or the phone locked, using free on-device speech or OpenAI's realtime model, which can also find, start and check threads for you. Built with Expo and React Native.",
+    "image": "https://opengraph.githubassets.com/1/aj47/bb-voice",
+    "github": "https://github.com/aj47/bb-voice",
+    "live": "https://github.com/aj47/bb-voice/releases"
+  },
+  {
+    "name": "bb plugins",
+    "description": "Plugins for the bb agentic IDE: fork a thread from any message, a kanban board whose cards start agent threads, inline media in chat, read-aloud replies, suggested next-step buttons, a streamer mode that masks emails, and more. Each installs with one bb plugin command.",
+    "image": "https://opengraph.githubassets.com/1/aj47/bb-plugins",
+    "github": "https://github.com/aj47/bb-plugins",
+    "live": "https://github.com/aj47/bb-plugins"
+  },
+  {
+    "name": "pi-live-subagents",
+    "description": "Spawn named child pi sessions that stay alive while the parent watches. Children stream into an overview UI with per-child logs and talk to each other over pi-intercom, for agents that play a game together or pair on a task.",
+    "image": "https://opengraph.githubassets.com/1/aj47/pi-live-subagents",
+    "github": "https://github.com/aj47/pi-live-subagents",
+    "live": "https://github.com/aj47/pi-live-subagents"
+  },
+  {
+    "name": "Hermes Live Clipper",
+    "description": "A local-first Hermes Agent plugin that watches a YouTube or Twitch livestream, transcribes it on the Mac with Parakeet, asks the Hermes model for clip candidates, and renders draft clips while the stream is still live. Nothing publishes without explicit approval.",
+    "image": "https://opengraph.githubassets.com/1/aj47/hermes-live-clipper",
+    "github": "https://github.com/aj47/hermes-live-clipper",
+    "live": "https://hermes-live-clipper.pages.dev/"
+  },
+  {
     "name": "VibeCodingTribe",
     "description": "A credit-based exchange where builders test each other's products. Features server-authoritative transactions, mission and claim workflows with escrow funding, GitHub/LinkedIn OAuth identities, a real-time public chat room, and an agent API with hosted callback inboxes. Built on React, Cloudflare Workers, and Durable Objects.",
     "image": "/project-thumbs/vibecodingtribe.jpg",
