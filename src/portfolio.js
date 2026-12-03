@@ -16,7 +16,7 @@ export const portfolioTimeline = timeline.map(group => ({
     const project = projects.find(item => item.name === projectMatches[milestone.id]);
     return {
       ...milestone,
-      github: project?.github,
+      github: project?.github ?? milestone.github,
       live: milestone.id === 'agentbattler' ? 'https://agentbattler.com' : project?.live,
       openSource: !!project,
     };

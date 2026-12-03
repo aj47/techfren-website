@@ -7,7 +7,7 @@ export const timeline = [
     id: 'aug-8', date: 'Aug 8–12', period: 'The first experiments',
     projects: [
       { id: 'agentbattler', name: 'AgentBattler', category: 'AI agents', description: 'Coding-agent benchmarks with inspectable results.', crop: [160, 417, 130, 75], videoId: 'e6eIZd1zHOQ', seconds: 2051, linkLabel: 'Demo · 34:11' },
-      { id: 'transcribe', name: 'Ultra Live Transcribe', category: 'Creator tools', description: 'Live transcription with an AI co-host.', crop: [449, 391, 180, 121], videoId: '_7YmZIomwW0', linkLabel: 'Short' },
+      { id: 'transcribe', name: 'Ultra Live Transcribe', category: 'Creator tools', description: 'Live transcription with an AI co-host.', crop: [449, 391, 180, 121], videoId: '_7YmZIomwW0', linkLabel: 'Short', github: 'https://github.com/aj47/ultra-live-transcribe' },
     ],
   },
   {
