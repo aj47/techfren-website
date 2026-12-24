@@ -5,5 +5,11 @@
     "image": "/tennis-camera-app.jpg",
     "live": "https://tenniscamera.app",
     "playStore": "https://play.google.com/store/apps/details?id=app.tenniscamera.app"
+  },
+  {
+    "name": "Habitha",
+    "description": "Habitha watches your webcam while you work and lights the edge of your screen when your hand lands on your face. It counts your touches each day and shows them on a 7-day chart. Video stays on your computer. $5 once, for Mac and Windows.",
+    "image": "/habitha.jpg",
+    "live": "https://habitha.com/?utm_source=techfren&utm_medium=referral&utm_campaign=products"
   }
 ]
